@@ -1,4 +1,4 @@
 <resources>
-    <string name="app_name">کنترل صفحه با هدفون</string>
+    <string name="app_name">Headset Page Controller</string>
     <string name="accessibility_service_description">دکمه هدفون را برای حرکت بین صفحات یا اسکرول دریافت می‌کند.</string>
 </resources>
