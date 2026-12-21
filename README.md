@@ -18,9 +18,9 @@ Headset Page Controller یک برنامه اندرویدی برای کنترل �
 
 ## نصب و راه‌اندازی
 
-1. از بخش **Actions** مخزن، آخرین اجرای موفق گردش‌کار **Build Android APK** را باز کنید.
-2. در بخش **Artifacts**، فایل `Headset-Page-Controller-apk` را دانلود کنید.
-3. فایل ZIP دانلودشده را استخراج کنید و فایل APK را روی گوشی نصب کنید.
+1. از بخش **Releases** مخزن، آخرین نسخه منتشرشده را باز کنید.
+2. از قسمت **Assets**، فایل `Headset-Page-Controller.apk` را دانلود کنید.
+3. فایل APK را روی گوشی اندرویدی نصب کنید.
 4. برنامه را باز کنید.
 5. دسترسی سرویس برنامه را از تنظیمات **Accessibility (دسترس‌پذیری)** اندروید فعال کنید.
 6. یکی از حالت‌های ورق‌زدن افقی یا اسکرول عمودی را انتخاب کنید.
@@ -28,13 +28,15 @@ Headset Page Controller یک برنامه اندرویدی برای کنترل �
 
 > برای فعال‌سازی سرویس دسترس‌پذیری، فقط در صورتی اجازه دسترسی بدهید که به برنامه و کد آن اعتماد دارید. این دسترسی می‌تواند امکان مشاهده و تعامل با محتوای صفحه را فراهم کند.
 
-## ساخت APK
+## ساخت خودکار APK
 
-برای ساخت برنامه نیازی به نصب Android Studio روی رایانه نیست. مخزن از **GitHub Actions** برای ساخت APK استفاده می‌کند.
+برای ساخت برنامه نیازی به نصب Android Studio روی رایانه نیست. این مخزن از **GitHub Actions** برای ساخت خودکار فایل APK استفاده می‌کند.
 
-- با Push کردن تغییرات به شاخه `main`، گردش‌کار ساخت اجرا می‌شود.
+- با Push کردن تغییرات به شاخه `main`، فرایند ساخت APK به‌صورت خودکار اجرا می‌شود.
 - همچنین می‌توان گردش‌کار **Build Android APK** را از تب **Actions** به‌صورت دستی اجرا کرد.
-- پس از پایان موفق ساخت، APK در بخش **Artifacts** در دسترس خواهد بود.
+- پس از پایان موفق ساخت، فایل APK از بخش **Artifacts** قابل دریافت است.
+
+> برای دانلود نسخه‌های رسمی و پایدار برنامه، به بخش **Releases** مراجعه کنید.
 
 ## نکته‌ها
 
@@ -61,9 +63,9 @@ Headset Page Controller is an Android app that lets you control page navigation 
 
 ## Installation and setup
 
-1. Open the latest successful **Build Android APK** workflow run in the repository's **Actions** tab.
-2. Download `Headset-Page-Controller-apk` from the **Artifacts** section.
-3. Extract the downloaded ZIP file and install the APK on your Android device.
+1. Open the latest published release from the repository's **Releases** section.
+2. Download `Headset-Page-Controller.apk` from the **Assets** section.
+3. Install the APK on your Android device.
 4. Open the app.
 5. Enable the app's service in Android **Accessibility** settings.
 6. Select either horizontal page-turning mode or vertical scrolling mode.
@@ -71,13 +73,15 @@ Headset Page Controller is an Android app that lets you control page navigation 
 
 > Only enable the Accessibility service if you trust the app and its source code. This permission can allow an app to observe and interact with on-screen content.
 
-## Build APK
+## Automatic APK Build
 
-You do not need to install Android Studio on your computer to build the APK. This repository uses **GitHub Actions**.
+You do not need to install Android Studio on your computer. This repository uses **GitHub Actions** to build the APK automatically.
 
-- Pushing changes to the `main` branch triggers the build workflow.
+- Pushing changes to the `main` branch automatically triggers the APK build process.
 - You can also run **Build Android APK** manually from the **Actions** tab.
 - After a successful build, the APK is available in the **Artifacts** section.
+
+> To download official and stable versions of the app, visit the **Releases** section.
 
 ## Notes
 
