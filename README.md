@@ -40,7 +40,7 @@ Headset Page Controller یک برنامه اندرویدی برای کنترل �
 
 - عملکرد برنامه به سازگاری گوشی، هدفون و برنامه مقصد با رویدادهای دکمه هدفون و سرویس دسترس‌پذیری اندروید بستگی دارد.
 - رفتار ورق‌زدن یا اسکرول ممکن است در برنامه‌های مختلف یکسان نباشد.
-- این پروژه با هدف کنترل عمومی پیمایش صفحه ساخته شده و محدود به فیدیبو نیست.
+
 
 ---
 
@@ -84,4 +84,3 @@ You do not need to install Android Studio on your computer to build the APK. Thi
 
 - App behavior depends on compatibility between the Android device, headset, target app, headset-button events, and the Android Accessibility service.
 - Page-turning and scrolling behavior may vary between apps.
-- The project is intended for general page navigation and is not limited to Fidibo.
